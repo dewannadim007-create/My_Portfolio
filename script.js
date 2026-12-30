@@ -218,7 +218,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
     const commands = {
         help: "Available commands: <span class='t-keyword'>about</span>, <span class='t-keyword'>skills</span>, <span class='t-keyword'>projects</span>, <span class='t-keyword'>contact</span>, <span class='t-keyword'>theme</span>, <span class='t-keyword'>clear</span>, <span class='t-keyword'>whoami</span>",
-        about: "Final year CSE student. Passionate about <span class='t-string'>Deep Learning</span> and creating <span class='t-function'>Trusted Datasets</span> for research.",
+        about: "CSE graduate. Passionate about <span class='t-string'>Deep Learning</span> and creating <span class='t-function'>Trusted Datasets</span> for research.",
         skills: "['Python', 'TensorFlow', 'Java', 'MySQL', 'MongoDB', 'Data Analysis','C/C++', 'php','HTML/CSS','js']",
         projects: "Featured: <span class='t-function'>Deepfake Detection Model</span> (91% Accuracy). Check the Projects section for more!",
         contact: "Email: <span class='t-string'>2022100000084@seu.edu.bd</span>",
